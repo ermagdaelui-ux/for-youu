@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Surprise ❤️</title>
+
+    <style>
+
+    body{
+        background:#ffe6eb;
+        text-align:center;
+        font-family:Arial;
+        padding-top:60px;
+    }
+
+    h1{
+        color:#ff4d6d;
+    }
+
+    p{
+        font-size:20px;
+        color:#444;
+    }
+
+    button{
+        padding:15px 30px;
+        background:#ff4d6d;
+        color:white;
+        border:none;
+        border-radius:10px;
+        font-size:18px;
+        cursor:pointer;
+    }
+
+    button:hover{
+        background:#ff1f4b;
+    }
+
+    video{
+        display:none;
+        width:100vw;
+        height:100vh;
+        object-fit:contain; /* Change to cover if you want it to fill the whole screen */
+        background:black;
+    }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>❤️ You Enter In My Heart ❤️</h1>
+
+<p>To the person who came into my life when I least expected it,
+
+If someone had told me before that a single person could change the way I smile,
+ the way I look forward to tomorrow,
+  and the way I appreciate the little things in life, 
+ I probably wouldn't have believed them. But then you came along, 
+ completely unexpected, and somehow you became one of the most important people in my life.</p>
+
+<p>Meeting you wasn't something I planned. It wasn't something I was searching for. Yet somehow, 
+at the perfect moment, our paths crossed, and everything slowly began to feel different. You brought happiness into my days without even trying. 
+You made ordinary moments feel unforgettable, and your presence became something I looked forward to more than I can explain.</p>
+
+<p>Thank you for every conversation, every laugh, every memory, every word of encouragement, and every moment you've shared with me.
+ Even on days when life feels overwhelming, knowing that you're there somehow makes everything a little lighter.
+  You have a way of making me feel understood, appreciated, and cared for, and that's something I will always treasure.</p>
+
+<p>I don't know what the future holds for us, but I do know this: meeting you has been one of the greatest blessings I've ever received. 
+Whether we are laughing together, talking for hours, or simply enjoying each other's company, every moment with you becomes a memory I never want to forget.</p>
+
+<p>No matter how much time passes, you'll always have a special place in my heart. ❤️</p>
+
+
+<button onclick="playVideo()">
+    Watch My Surprise 🎥
+</button>
+
+<br><br>
+
+<video id="video" controls>
+    <source src="us.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+<script>
+
+function playVideo(){
+
+    const video = document.getElementById("video");
+
+    // Hide the message and button
+    document.querySelector("h1").style.display = "none";
+    document.querySelector("p").style.display = "none";
+    document.querySelector("button").style.display = "none";
+
+    // Show the video
+    video.style.display = "block";
+
+    // Play the video
+    video.play();
+
+    // Request fullscreen
+    if(video.requestFullscreen){
+        video.requestFullscreen();
+    }else if(video.webkitRequestFullscreen){
+        video.webkitRequestFullscreen(); // Safari
+    }else if(video.msRequestFullscreen){
+        video.msRequestFullscreen(); // Edge
+    }
+
+}
+
+</script>
+
+</body>
+</html>
